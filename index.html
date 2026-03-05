@@ -1,0 +1,548 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
+    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png" />
+    <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png" />
+    <link rel="manifest" href="/site.webmanifest" />
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Аренда коленчатой автовышки 22 м — Мурманск</title>
+
+    <!-- SEO -->
+    <meta
+      name="description"
+      content="Аренда коленчатой автовышки 22 м в Мурманске. Цена от 2500 ₽/час. Безопасность, оперативность, гибкие условия аренды."
+    />
+    <meta name="author" content="Ваше имя или название компании" />
+    <meta
+      name="keywords"
+      content="аренда, автовышка, Мурманск, услуги, высотные работы"
+    />
+
+    <!-- Стили (подключение external CSS) -->
+    <link rel="stylesheet" href="styles.css" />
+
+    <style>
+      /* Общие стили для навигационной панели */
+      .top-nav {
+        position: fixed;
+        top: 20px;
+        right: 20px;
+        display: flex;
+        gap: 12px;
+        background: rgba(0, 0, 0, 0.6);
+        padding: 10px 16px;
+        border-radius: 8px;
+        z-index: 9999;
+        backdrop-filter: blur(4px);
+        transition: all 0.3s ease;
+      }
+      .top-nav button {
+        background: #aee3ff;
+        border: none;
+        padding: 8px 14px;
+        border-radius: 6px;
+        cursor: pointer;
+        font-weight: bold;
+        transition:
+          background 0.3s,
+          transform 0.2s;
+      }
+      .top-nav button:hover {
+        background: #79c1e5;
+        transform: scale(1.05);
+      }
+
+      /* Анимации и стили для меню */
+      .menu {
+        transition:
+          max-height 0.5s ease,
+          opacity 0.5s ease;
+        overflow: hidden;
+        max-height: 0;
+        opacity: 0;
+      }
+      .menu.show {
+        max-height: 500px;
+        opacity: 1;
+      }
+
+      /* Анимация для кнопки меню */
+      .menu-toggle {
+        transition:
+          background-color 0.3s,
+          transform 0.3s;
+      }
+      .menu-toggle:hover {
+        background-color: #aee3ff;
+        transform: scale(1.05);
+      }
+
+      /* Плавное появление секций */
+      section {
+        opacity: 0;
+        transform: translateY(20px);
+        transition:
+          opacity 0.8s ease,
+          transform 0.8s ease;
+      }
+      section.visible {
+        opacity: 1;
+        transform: translateY(0);
+      }
+
+      /* Анимации карточек */
+      .card {
+        opacity: 0;
+        transform: translateY(20px);
+        transition:
+          opacity 0.6s ease,
+          transform 0.6s ease;
+      }
+      .card.show {
+        opacity: 1;
+        transform: translateY(0);
+      }
+
+      /* Кнопки и элементы с плавным эффектом */
+      .btn {
+        transition:
+          background-color 0.3s,
+          transform 0.3s;
+      }
+      .btn:hover {
+        background-color: #aee3ff;
+        transform: scale(1.02);
+      }
+    </style>
+  </head>
+  <body>
+    <div
+      id="topLeftNumber"
+      style="
+        position: fixed;
+        top: 20px;
+        left: 20px;
+        z-index: 9999;
+        cursor: pointer;
+      "
+    >
+      +7 <span style="letter-spacing: 2px">906</span>
+      <span style="letter-spacing: 2px">291</span>-<span
+        style="letter-spacing: 2px"
+        >66</span
+      >-<span style="letter-spacing: 2px">93</span>
+    </div>
+    <!-- Вставка блока с текстом сверху -->
+    <div
+      style="
+        text-align: center;
+        padding: 20px;
+        background: rgba(11, 18, 32, 0.6);
+        font-size: 20px;
+        color: #ffd700;
+        font-family: &quot;Arial&quot;, sans-serif;
+        font-weight: bold;
+      "
+    >
+      Профессиональные высотные работы и аренда спецтехники в Мурманске —
+      качество и безопасность!
+    </div>
+
+    <!-- Навигационная панель сверху -->
+    <div class="top-nav" id="topNav">
+      <button data-target="#reviews">Отзывы</button>
+      <button data-target="#price">Цена</button>
+      <button data-target="#order">Отправить заявку</button>
+    </div>
+
+    <!-- Адаптивное меню -->
+    <nav class="main-nav" aria-label="Главное меню" style="margin-top: 70px">
+      <button class="menu-toggle" aria-label="Открыть меню">Меню</button>
+      <ul class="menu">
+        <li><a href="#hero">Главная</a></li>
+        <li><a href="#features">Особенности</a></li>
+        <li><a href="#gallery">Галерея</a></li>
+        <li><a href="#price">Цены</a></li>
+        <li><a href="#reviews">Отзывы</a></li>
+        <li><a href="#order">Заказать</a></li>
+      </ul>
+    </nav>
+
+    <header id="hero" style="padding: 0"></header>
+
+    <main>
+      <section class="hero" aria-label="Главная секция">
+        <div class="panel" style="flex: 1">
+          <h2 style="margin: 0 0 6px; font-size: 22px; color: #aee3ff">
+            Коленчатая автовышка 22 метра
+          </h2>
+          <p style="margin: 0 0 12px; color: #d8e6ff">
+            Аренда надежной автовышки в Мурманске для высотных работ:
+            электромонтаж, реконструкция, фасадные работы и обслуживание крыш.
+            Гарантированная безопасность и оперативность.
+          </p>
+
+          <div class="priceBox">
+            <span class="price">от 2 500 ₽/ч</span>
+            <span class="specs" aria-label="Характеристики">
+              <span class="spec">Рабочая высота: 22 м</span>
+              <span class="what">Гидравлика</span>
+              <span class="spec">Грузоподъёмность: до 230 кг</span>
+            </span>
+          </div>
+
+          <hr class="divider" />
+          <a
+            href="#order"
+            class="btn"
+            onclick="
+              document
+                .getElementById('order')
+                .scrollIntoView({ behavior: 'smooth' })
+            "
+            >Забронировать сейчас</a
+          >
+          <button
+            class="btn secondary"
+            onclick="
+              document
+                .getElementById('contacts')
+                .scrollIntoView({ behavior: 'smooth' })
+            "
+            style="margin-left: 8px"
+          >
+            Контакты
+          </button>
+        </div>
+
+        <div class="panel" style="flex: 0 0 420px; text-align: left">
+          <h2 style="margin: 0 0 8px; font-size: 20px">Почему выбирают нас</h2>
+          <ul
+            style="
+              margin: 0;
+              padding-left: 18px;
+              color: #dbe7ff;
+              line-height: 1.6;
+            "
+          >
+            <li>Доступная цена и прозрачная тарификация</li>
+            <li>Пунктуальность и безопасность на объекте</li>
+            <li>Обслуживание и гарантия перед выездом</li>
+            <li>Работа в Мурманске и окрестностях</li>
+          </ul>
+        </div>
+      </section>
+
+      <section id="features" aria-label="Особенности услуги">
+        <div class="grid">
+          <div class="card">
+            <h3>Высокие потолки и сложные объекты</h3>
+            <p>
+              22 метра рабочей высоты позволяют добраться до самых недоступных
+              точек.
+            </p>
+          </div>
+          <div class="card">
+            <h3>Безопасность</h3>
+            <p>Проверенная техника и сертифицированные операторы.</p>
+          </div>
+          <div class="card">
+            <h3>Скорость монтажа</h3>
+            <p>Минимальные сроки подготовки на объекте.</p>
+          </div>
+          <div class="card">
+            <h3>Гарантии</h3>
+            <p>Четкие условия и договор аренды.</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Галерея -->
+      <section id="gallery" aria-label="Галерея">
+        <div class="panel" style="max-width: 1100px; margin: 0 auto">
+          <h2 style="margin: 0 0 12px">Галерея</h2>
+          <div class="gallery-grid">
+            <img src="image (1).png" alt="Автовышка на объекте" />
+            <img src="image.png" alt="Высотные работы" />
+            <img src="images/shot3.jpg" alt="Оператор на высоте" />
+            <img src="images/shot4.jpg" alt="Процесс монтажа" />
+          </div>
+        </div>
+      </section>
+
+      <!-- Цены -->
+      <section id="price" aria-label="Цены и условия">
+        <div class="panel" style="max-width: 900px; margin: 0 auto">
+          <h2 style="margin: 0 0 8px">Цены</h2>
+          <p style="color: var(--muted); margin: 0 0 12px">
+            Стоимость аренды начинается от 2 500 ₽ за час. Наличие объектов под
+            ваш график, скидки на длительные заказы, а также услуга выезда на
+            объект.
+          </p>
+          <ul style="margin: 0; padding-left: 18px; color: #dbe7ff">
+            <li>Минимальный заказ: 2 часа</li>
+            <li>Доставка и монтаж включены по договору</li>
+          </ul>
+        </div>
+      </section>
+
+      <!-- ОТЗЫВЫ ВНИЗ, где уже есть -->
+      <!-- Перенесем сюда -->
+      <section
+        id="reviews"
+        aria-label="Отзывы"
+        class="reviews"
+        style="margin-top: 40px"
+      >
+        <h2 style="margin-top: 0; font-size: 20px; text-align: center">
+          Отзывы наших клиентов
+        </h2>
+        <div
+          class="grid"
+          style="
+            margin-top: 8px;
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 20px;
+          "
+        >
+          <div class="card" style="flex: 1 1 250px">
+            <strong>Иван, Мурманск</strong>
+            <p style="color: #dbe7ff; margin: 6px 0 0">
+              «Работали на фасаде многоэтажки. Техника в хорошем состоянии,
+              оператор профессионал. Рекомендую!»
+            </p>
+          </div>
+          <div class="card" style="flex: 1 1 250px">
+            <strong>Ольга, Мурманск</strong>
+            <p style="color: #dbe7ff; margin: 6px 0 0">
+              «Удобно и быстро. Взяли на полдня — всё прошло без проблем.»
+            </p>
+          </div>
+          <div class="card" style="flex: 1 1 250px">
+            <strong>Сергей, Кольский</strong>
+            <p style="color: #dbe7ff; margin: 6px 0 0">
+              «Безопасная работа и прозрачная цена. Вернёмся ещё.»
+            </p>
+          </div>
+          <!-- добавляем новые отзывы сюда -->
+          <div class="card" style="flex: 1 1 250px">
+            <strong>Алексей, Мурманск</strong>
+            <p style="color: #dbe7ff; margin: 6px 0 0">
+              «Всё было выполнено быстро и профессионально. Спасибо!»
+            </p>
+          </div>
+          <div class="card" style="flex: 1 1 250px">
+            <strong>Марина, Мурманск</strong>
+            <p style="color: #dbe7ff; margin: 6px 0 0">
+              «Отличный сервис и хорошая техника. Обязательно обратимся снова.»
+            </p>
+          </div>
+          <div class="card" style="flex: 1 1 250px">
+            <strong>Дмитрий, Мурманск</strong>
+            <p style="color: #dbe7ff; margin: 6px 0 0">
+              «Работа выполнена аккуратно и в срок. Рекомендую!»
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Заказ -->
+      <section id="order" aria-label="Заказать">
+        <div class="panel" style="max-width: 900px; margin: 0 auto">
+          <h2 style="margin: 0 0 8px">Заказ и монтаж</h2>
+          <p style="color: var(--muted); margin: 0 0 12px">
+            Введите данные, и мы свяжемся с вами для подтверждения времени
+            выезда.
+          </p>
+          <form id="apiForm">
+            <input
+              type="text"
+              name="name"
+              placeholder="Ваше имя"
+              required
+              style="
+                padding: 12px;
+                border-radius: 8px;
+                border: 1px solid #334155;
+                background: #0b1220;
+                color: white;
+                width: 100%;
+                margin-bottom: 8px;
+              "
+            />
+            <input
+              type="tel"
+              name="phone"
+              placeholder="Телефон"
+              required
+              style="
+                padding: 12px;
+                border-radius: 8px;
+                border: 1px solid #334155;
+                background: #0b1220;
+                color: white;
+                width: 100%;
+                margin-bottom: 8px;
+              "
+            />
+            <input
+              type="date"
+              name="date"
+              required
+              style="
+                padding: 12px;
+                border-radius: 8px;
+                border: 1px solid #334155;
+                background: #0b1220;
+                color: white;
+                width: 100%;
+                margin-bottom: 8px;
+              "
+            />
+            <select
+              name="time"
+              required
+              style="
+                padding: 12px;
+                border-radius: 8px;
+                border: 1px solid #334155;
+                background: #0b1220;
+                color: white;
+                width: 100%;
+                margin-bottom: 8px;
+              "
+            >
+              <option value="">Выберите время</option>
+              <option>08:00–12:00</option>
+              <option>12:00–16:00</option>
+              <option>16:00–20:00</option>
+            </select>
+            <textarea
+              name="requirements"
+              placeholder="Особые требования (высота объекта, доступ, паркинг и т.д.)"
+              rows="4"
+              style="
+                padding: 12px;
+                border-radius: 8px;
+                border: 1px solid #334155;
+                background: #0b1220;
+                color: white;
+                width: 100%;
+                margin-bottom: 8px;
+              "
+            ></textarea>
+            <button class="btn" type="submit">Отправить заявку</button>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <footer
+      id="contacts"
+      style="
+        padding: 20px;
+        text-align: center;
+        color: var(--muted);
+        font-size: 12px;
+      "
+    >
+      © 2026 Аренда автовышки — город Мурманск. Все данные условны.
+    </footer>
+
+    <!-- Скрипты с анимациями -->
+    <script>
+      // Анимация меню
+      document.addEventListener("DOMContentLoaded", function () {
+        const toggle = document.querySelector(".menu-toggle");
+        const menu = document.querySelector(".menu");
+        if (toggle && menu) {
+          toggle.addEventListener("click", () => {
+            menu.classList.toggle("show");
+          });
+        }
+
+        // Анимация секций при прокрутке
+        const sections = document.querySelectorAll("section");
+        const observerOptions = {
+          threshold: 0.1,
+        };
+        const observer = new IntersectionObserver((entries, obs) => {
+          entries.forEach((entry) => {
+            if (entry.isIntersecting) {
+              entry.target.classList.add("visible");
+              if (entry.target.classList.contains("card")) {
+                entry.target.classList.add("show");
+              }
+            }
+          });
+        }, observerOptions);
+
+        sections.forEach((section) => {
+          section.classList.add("visible");
+          if (section.querySelectorAll(".card")) {
+            section.querySelectorAll(".card").forEach((card) => {
+              observer.observe(card);
+            });
+          }
+        });
+
+        // Навигационные кнопки сверху
+        document.querySelectorAll(".top-nav button").forEach((btn) => {
+          btn.addEventListener("click", () => {
+            const target = document.querySelector(btn.dataset.target);
+            if (target) {
+              target.scrollIntoView({ behavior: "smooth" });
+            }
+          });
+        });
+      });
+
+      // Обработка формы с анимацией
+      document
+        .getElementById("apiForm")
+        .addEventListener("submit", function (e) {
+          e.preventDefault();
+
+          const formData = {
+            name: this.elements["name"].value,
+            phone: this.elements["phone"].value,
+            date: this.elements["date"].value,
+            time: this.elements["time"].value,
+            requirements: this.elements["requirements"].value,
+          };
+
+          const submitBtn = this.querySelector('button[type="submit"]');
+          submitBtn.disabled = true;
+          submitBtn.innerHTML = "Отправка...";
+
+          fetch("https://your-api.com/submit", {
+            // замените на ваш реальный API-URL
+            method: "POST",
+            headers: {
+              "Content-Type": "application/json",
+            },
+            body: JSON.stringify(formData),
+          })
+            .then((response) => {
+              if (response.ok) {
+                alert("Заявка успешно отправлена!");
+                this.reset();
+              } else {
+                throw new Error("Ошибка при отправке формы");
+              }
+            })
+            .catch((error) => {
+              alert("Произошла ошибка: " + error.message);
+            })
+            .finally(() => {
+              submitBtn.disabled = false;
+              submitBtn.innerHTML = "Отправить заявку";
+            });
+        });
+    </script>
+  </body>
+</html>
